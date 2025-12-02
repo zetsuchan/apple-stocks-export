@@ -1,5 +1,9 @@
 # Apple Stocks Export
 
+<p align="center">
+  <img src="images/freeing-stocks-data.png" alt="Freeing the Stocks Data" width="400">
+</p>
+
 A Swift CLI tool that extracts your Apple Stocks watchlist to CSV format. Works on macOS Sequoia and later.
 
 ## The Problem
@@ -12,6 +16,10 @@ This tool uses two extraction methods with automatic fallback:
 
 1. **Accessibility API** (Primary) - Scrapes the running Stocks.app UI in real-time
 2. **Filesystem Cache** (Fallback) - Parses cached widget data when app isn't running
+
+<p align="center">
+  <img src="images/dual-extraction.png" alt="Dual-Extraction Pipeline" width="400">
+</p>
 
 ## Installation
 
@@ -73,6 +81,10 @@ GLTR,abrdn Physical Precious Metals Basket,138.14,+0.56,+0.41%
 - If needed: System Settings → Privacy & Security → Full Disk Access → Add Terminal.app
 
 ## How It Works
+
+<p align="center">
+  <img src="images/parallel-agents.png" alt="Parallel Agents at Work" width="400">
+</p>
 
 ### Accessibility Extraction
 - Finds `com.apple.stocks` process via `NSWorkspace`
